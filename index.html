@@ -226,7 +226,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <button type="button" data-filter="a" class="a" aria-pressed="false"><span class="dot" aria-hidden="true"></span>AI for decisions</button>
       <button type="button" data-filter="o" class="o" aria-pressed="false"><span class="dot" aria-hidden="true"></span>Optimization for AI</button>
     </div>
-    <p class="count" id="count" aria-live="polite">Showing all 13</p>
+    <p class="count" id="count" aria-live="polite">Showing all 14</p>
 
     <ol class="pubs" reversed>
       <li class="pub" data-theme="o">
@@ -247,7 +247,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <p class="authors">Yubo Li, <b>Yidi Miao</b>, Ramayya Krishnan, Rema Padman</p>
           <p class="venue"><span class="tag">Optimization for AI</span><span>Preprint, arXiv:2609.26550</span></p>
           <details><summary>Summary</summary><p>Using an LLM to grade other models works well but is slow and costly. JEV is a judge that returns only a verdict and its probabilities. When it is confident, its verdict is accepted; when it is unsure, the case goes to a slower reasoning judge. We compare it with sixteen other judges, with blinded human adjudication. On 1,610 response comparisons, routing this way reached 93.4% accuracy against GPT-6's 92.5%, at 59% lower estimated API cost. In live tests on two new datasets it matched GPT-6's accuracy at about 25% lower cost.</p></details>
-          <p class="plinks"><a href="https://arxiv.org/abs/2609.26550">arXiv</a><a href="https://arxiv.org/pdf/2609.26550">PDF</a></p>
+          <p class="plinks"><a href="https://yubol-bobo.github.io/jev-as-a-judge/">Project page</a><a href="https://arxiv.org/abs/2609.26550">arXiv</a><a href="https://arxiv.org/pdf/2609.26550">PDF</a></p>
+        </div>
+      </li>
+
+      <li class="pub" data-theme="o">
+        <div class="yr">2026</div>
+        <div>
+          <h3><a href="https://yubol-bobo.github.io/rlcd-survey/">Calibration-Aware Reinforcement Learning for Large Language Models: A Survey of Objectives, Optimization, and Decision-Making</a></h3>
+          <p class="authors">Yubo Li, <b>Yidi Miao</b>, Ramayya Krishnan, Rema Padman</p>
+          <p class="venue"><span class="tag">Optimization for AI</span><span>Preprint, CMU KiltHub</span></p>
+          <details><summary>Summary</summary><p>When an LLM is trained with reinforcement learning, does the confidence it reports still mean what a decision needs it to mean? This survey traces how probability targets, training objectives, and update rules shape that confidence and how it is used to make decisions, comparing reinforcement learning with supervised and after-the-fact calibration methods.</p></details>
+          <p class="plinks"><a href="https://yubol-bobo.github.io/rlcd-survey/">Project page</a><a href="https://kilthub.cmu.edu/articles/preprint/Calibration-Aware_Reinforcement_Learning_for_Large_Language_Models_A_Survey_of_Objectives_Optimization_and_Decision-Making/33989641">KiltHub</a><a href="https://github.com/yubol-bobo/rlcd-survey">Code</a><a href="https://yubol-bobo.github.io/rlcd-survey/pdf/calibration-aware-rl-survey.pdf">PDF</a></p>
         </div>
       </li>
 
@@ -312,7 +323,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <p class="authors">Yubo Li, <b>Yidi Miao</b>, Xueying Ding, Ramayya Krishnan, Rema Padman</p>
           <p class="venue"><span class="tag">Optimization for AI</span><span><i>Findings of ACL 2025</i>. Also at the NeurIPS 2025 Workshop on Multi-Turn Interactions in LLMs.</span></p>
           <details><summary>Summary</summary><p>Do LLMs keep correct answers when users push back over several turns? We test six LLMs across 44 subjects and eight kinds of follow-up, such as misleading suggestions and social pressure. We introduce a consistency score that weights where in the conversation answers change, and a confidence-aware way of generating responses that raised GPT-4o's mean accuracy from 71.3% to 74.8% across eight follow-up rounds.</p></details>
-          <p class="plinks"><a href="https://aclanthology.org/2025.findings-acl.347/">Paper</a><a href="https://github.com/yubol-bobo/MT-Consistency">Code</a><a href="/assets/files/2025.findings-acl.347.pdf">PDF</a></p>
+          <p class="plinks"><a href="https://yubol-bobo.github.io/MT-Consistency/">Project page</a><a href="https://aclanthology.org/2025.findings-acl.347/">Paper</a><a href="https://github.com/yubol-bobo/MT-Consistency">Code</a><a href="/assets/files/2025.findings-acl.347.pdf">PDF</a></p>
         </div>
       </li>
 
@@ -323,7 +334,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <p class="authors">Yubo Li, Tianyang Zhou, Xiaobin Shen, <b>Yidi Miao</b>, Rema Padman, Ramayya Krishnan</p>
           <p class="venue"><span class="tag">Optimization for AI</span><span>Working paper</span></p>
           <details><summary>Summary</summary><p>Most work on LLM confidence asks how to measure it. This survey asks how systems should act on it, treating confidence as a control signal across training, inference, routing, retrieval, risk management, and agents.</p></details>
-          <p class="plinks"><a href="https://yubol-bobo.github.io/awesome-llm-confidence/">Project page</a><a href="/assets/files/conf-as-control.pdf">PDF</a></p>
+          <p class="plinks"><a href="https://yubol-bobo.github.io/awesome-llm-confidence/">Project page</a><a href="https://github.com/yubol-bobo/awesome-llm-confidence">Paper list</a><a href="/assets/files/conf-as-control.pdf">PDF</a></p>
         </div>
       </li>
 
@@ -334,7 +345,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <p class="authors">Yubo Li, Xiaobin Shen†, <b>Yidi Miao</b>†, Xueying Ding‡, Xinyu Yao‡, Ramayya Krishnan, Rema Padman</p>
           <p class="venue"><span class="tag">Optimization for AI</span><span><i>Transactions on Machine Learning Research</i> (TMLR), 2026. † and ‡ mark equal contribution.</span></p>
           <details><summary>Summary</summary><p>A survey of how LLMs handle conversations that span many turns: the tasks, the benchmarks, and open problems in keeping context, reasoning, fairness, and safety.</p></details>
-          <p class="plinks"><a href="https://arxiv.org/abs/2504.04717">arXiv</a><a href="/assets/files/2504.04717v6.pdf">PDF</a></p>
+          <p class="plinks"><a href="https://yubol-bobo.github.io/Awesome-Multi-Turn-LLMs/">Project page</a><a href="https://openreview.net/forum?id=UYNQXPevpF">OpenReview</a><a href="https://arxiv.org/abs/2504.04717">arXiv</a><a href="https://github.com/yubol-bobo/Awesome-Multi-Turn-LLMs">Paper list</a><a href="/assets/files/2504.04717v6.pdf">PDF</a></p>
         </div>
       </li>
 
