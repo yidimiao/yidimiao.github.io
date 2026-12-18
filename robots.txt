@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yidimiao.github.io/sitemap.xml
